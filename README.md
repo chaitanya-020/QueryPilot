@@ -216,4 +216,4 @@ Data: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/data
 
 ## Author
 
-**Sai Prasad Reddy Kukudala**, M.S. Computer Science, University of Oklahoma
+**Sai Chaitanya Gelivi**, M.S. Computer Science, University of Oklahoma
